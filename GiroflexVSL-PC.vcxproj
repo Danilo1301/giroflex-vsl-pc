@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release GTA-SA|Win32">
+      <Configuration>Release GTA-SA</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug GTA-SA|Win32">
+      <Configuration>Debug GTA-SA</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="include\imgui\backends\imgui_impl_dx9.cpp" />
+    <ClCompile Include="include\imgui\backends\imgui_impl_win32.cpp" />
+    <ClCompile Include="include\imgui\imgui.cpp" />
+    <ClCompile Include="include\imgui\imgui_draw.cpp" />
+    <ClCompile Include="include\imgui\imgui_tables.cpp" />
+    <ClCompile Include="include\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="include\json_reader.cpp" />
+    <ClCompile Include="include\json_value.cpp" />
+    <ClCompile Include="include\json_writer.cpp" />
+    <ClCompile Include="source\Config.cpp" />
+    <ClCompile Include="source\Keybinds.cpp" />
+    <ClCompile Include="source\LightGroup.cpp" />
+    <ClCompile Include="source\LightGroups.cpp" />
+    <ClCompile Include="source\Mod.cpp" />
+    <ClCompile Include="source\OriginalLights.cpp" />
+    <ClCompile Include="source\Pattern.cpp" />
+    <ClCompile Include="source\Patterns.cpp" />
+    <ClCompile Include="source\Point.cpp" />
+    <ClCompile Include="source\Textures.cpp" />
+    <ClCompile Include="source\Vehicle.cpp" />
+    <ClCompile Include="source\VehicleDummy.cpp" />
+    <ClCompile Include="source\Vehicles.cpp" />
+    <ClCompile Include="source\audio\Bass.cpp" />
+    <ClCompile Include="source\audio\SirenAudio.cpp" />
+    <ClCompile Include="source\input\Input.cpp" />
+    <ClCompile Include="source\localization\Localization.cpp" />
+    <ClCompile Include="source\log\Log.cpp" />
+    <ClCompile Include="source\menu\Menu.cpp" />
+    <ClCompile Include="source\menu\PositionEditor.cpp" />
+    <ClCompile Include="source\menu\TipMessage.cpp" />
+    <ClCompile Include="source\menu\item\Button.cpp" />
+    <ClCompile Include="source\menu\item\ButtonKey.cpp" />
+    <ClCompile Include="source\menu\item\CheckBox.cpp" />
+    <ClCompile Include="source\menu\item\ColorPicker.cpp" />
+    <ClCompile Include="source\menu\item\Item.cpp" />
+    <ClCompile Include="source\menu\item\Options.cpp" />
+    <ClCompile Include="source\pch.cpp" />
+    <ClCompile Include="source\windows\WindowController.cpp" />
+    <ClCompile Include="source\windows\WindowCorona.cpp" />
+    <ClCompile Include="source\windows\WindowEditingOptions.cpp" />
+    <ClCompile Include="source\windows\WindowHandset.cpp" />
+    <ClCompile Include="source\windows\WindowLightGroup.cpp" />
+    <ClCompile Include="source\windows\WindowLightbarLed.cpp" />
+    <ClCompile Include="source\windows\WindowLightgroupMenu.cpp" />
+    <ClCompile Include="source\windows\WindowMain.cpp" />
+    <ClCompile Include="source\windows\WindowPoint.cpp" />
+    <ClCompile Include="source\windows\WindowReflection.cpp" />
+    <ClCompile Include="source\windows\WindowRotateObject.cpp" />
+    <ClCompile Include="source\windows\WindowSelectPattern.cpp" />
+    <ClCompile Include="source\windows\WindowSettings.cpp" />
+    <ClCompile Include="source\windows\WindowShadow.cpp" />
+    <ClCompile Include="source\windows\WindowSound.cpp" />
+    <ClCompile Include="source\windows\WindowWhiteCorona.cpp" />
+    <ClCompile Include="source\windows\mobile\MobileEffects.cpp" />
+    <ClCompile Include="source\windows\mobile\MobilePanel.cpp" />
+    <ClCompile Include="source\windows\mobile\MobileScreens.cpp" />
+    <ClCompile Include="source\windows\mobile\MobileSettings.cpp" />
+    <ClCompile Include="source\windows\mobile\MobileUI.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\imgui\backends\imgui_impl_dx9.h" />
+    <ClInclude Include="include\imgui\backends\imgui_impl_win32.h" />
+    <ClInclude Include="include\imgui\imconfig.h" />
+    <ClInclude Include="include\imgui\imgui.h" />
+    <ClInclude Include="include\imgui\imgui_internal.h" />
+    <ClInclude Include="include\imgui\imstb_rectpack.h" />
+    <ClInclude Include="include\imgui\imstb_textedit.h" />
+    <ClInclude Include="include\imgui\imstb_truetype.h" />
+    <ClInclude Include="source\Config.h" />
+    <ClInclude Include="source\EditorState.h" />
+    <ClInclude Include="source\Fields.h" />
+    <ClInclude Include="source\Keybind.h" />
+    <ClInclude Include="source\Keybinds.h" />
+    <ClInclude Include="source\LightGroup.h" />
+    <ClInclude Include="source\LightGroupRotateObject.h" />
+    <ClInclude Include="source\LightGroupShadow.h" />
+    <ClInclude Include="source\LightGroups.h" />
+    <ClInclude Include="source\Mod.h" />
+    <ClInclude Include="source\OriginalLights.h" />
+    <ClInclude Include="source\Pattern.h" />
+    <ClInclude Include="source\PatternCycleStep.h" />
+    <ClInclude Include="source\PatternLoop.h" />
+    <ClInclude Include="source\Patterns.h" />
+    <ClInclude Include="source\Point.h" />
+    <ClInclude Include="source\Settings.h" />
+    <ClInclude Include="source\Textures.h" />
+    <ClInclude Include="source\Vehicle.h" />
+    <ClInclude Include="source\VehicleDummy.h" />
+    <ClInclude Include="source\VehiclePatternData.h" />
+    <ClInclude Include="source\Vehicles.h" />
+    <ClInclude Include="source\audio\Bass.h" />
+    <ClInclude Include="source\audio\SirenAudio.h" />
+    <ClInclude Include="source\input\Input.h" />
+    <ClInclude Include="source\localization\Localization.h" />
+    <ClInclude Include="source\log\Log.h" />
+    <ClInclude Include="source\menu\Menu.h" />
+    <ClInclude Include="source\menu\PositionEditor.h" />
+    <ClInclude Include="source\menu\TipMessage.h" />
+    <ClInclude Include="source\menu\item\Button.h" />
+    <ClInclude Include="source\menu\item\ButtonKey.h" />
+    <ClInclude Include="source\menu\item\CheckBox.h" />
+    <ClInclude Include="source\menu\item\ColorPicker.h" />
+    <ClInclude Include="source\menu\item\Item.h" />
+    <ClInclude Include="source\menu\item\Options.h" />
+    <ClInclude Include="source\menu\item\Widgets.h" />
+    <ClInclude Include="source\pch.h" />
+    <ClInclude Include="source\windows\UICommon.h" />
+    <ClInclude Include="source\windows\WindowController.h" />
+    <ClInclude Include="source\windows\WindowCorona.h" />
+    <ClInclude Include="source\windows\WindowEditingOptions.h" />
+    <ClInclude Include="source\windows\WindowHandset.h" />
+    <ClInclude Include="source\windows\WindowLightGroup.h" />
+    <ClInclude Include="source\windows\WindowLightbarLed.h" />
+    <ClInclude Include="source\windows\WindowLightgroupMenu.h" />
+    <ClInclude Include="source\windows\WindowMain.h" />
+    <ClInclude Include="source\windows\WindowPoint.h" />
+    <ClInclude Include="source\windows\WindowReflection.h" />
+    <ClInclude Include="source\windows\WindowRotateObject.h" />
+    <ClInclude Include="source\windows\WindowSelectPattern.h" />
+    <ClInclude Include="source\windows\WindowSettings.h" />
+    <ClInclude Include="source\windows\WindowShadow.h" />
+    <ClInclude Include="source\windows\WindowSound.h" />
+    <ClInclude Include="source\windows\WindowWhiteCorona.h" />
+    <ClInclude Include="source\windows\mobile\MobileUI.h" />
+    <ClInclude Include="source\windows\mobile\WindowMobile.h" />
+    <ClInclude Include="source\windows\mobile\WindowMobilePanel.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3A0D6283-26DB-5589-0F6F-C6AFFBDB31EE}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>GiroflexVSL-PC</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release GTA-SA|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug GTA-SA|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release GTA-SA|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug GTA-SA|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release GTA-SA|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IgnoreImportLibrary>true</IgnoreImportLibrary>
+    <OutDir>$(ProjectDir)bin\GTA-SA\Release\</OutDir>
+    <IntDir>$(ProjectDir)obj\GTA-SA\Release\</IntDir>
+    <TargetName>GiroflexVSL</TargetName>
+    <TargetExt>.asi</TargetExt>
+    <IncludePath>$(ProjectDir)include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug GTA-SA|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <IgnoreImportLibrary>true</IgnoreImportLibrary>
+    <OutDir>$(ProjectDir)bin\GTA-SA\Debug\</OutDir>
+    <IntDir>$(ProjectDir)obj\GTA-SA\Debug\</IntDir>
+    <TargetName>GiroflexVSL-PC.SA</TargetName>
+    <TargetExt>.asi</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release GTA-SA|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_NDEBUG;_CRT_NON_CONFORMING_SWPRINTFS;TARGET_NAME=R"($(TargetName))";GTASA;GTAGAME_NAME="San Andreas";GTAGAME_ABBR="SA";GTAGAME_ABBRLOW="sa";GTAGAME_PROTAGONISTNAME="CJ";GTAGAME_CITYNAME="San Andreas";PLUGIN_SGV_10US;RW;_LA_SUPPORT;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)source;$(ProjectDir)include;$(ProjectDir)include\imgui;$(ProjectDir)include\imgui\backends;$(PLUGIN_SDK_DIR)\plugin_sa;$(PLUGIN_SDK_DIR)\plugin_sa\game_sa;$(PLUGIN_SDK_DIR)\plugin_sa\game_sa\enums;$(PLUGIN_SDK_DIR)\plugin_sa\game_sa\rw;$(PLUGIN_SDK_DIR)\shared;$(PLUGIN_SDK_DIR)\shared\game;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/sdl- /utf-8 /std:c++latest %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <AdditionalDependencies>Plugin.lib;d3d9.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(PLUGIN_SDK_DIR)\output\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <ImportLibrary>bin\GTA-SA\Release\GiroflexVSL-PC.SA.lib</ImportLibrary>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <PostBuildEvent>
+      <Command>if defined GTA_SA_DIR (
+
+    taskkill /IM gta_sa.exe /F /FI "STATUS eq RUNNING"
+
+    if not exist "$(GTA_SA_DIR)\modloader\GiroflexVSL" (
+        mkdir "$(GTA_SA_DIR)\modloader\GiroflexVSL"
+    )
+
+    xcopy /Y "$(TargetPath)" "$(GTA_SA_DIR)\modloader\GiroflexVSL\"
+
+)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug GTA-SA|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>DEBUG;_CRT_NON_CONFORMING_SWPRINTFS;TARGET_NAME=R"($(TargetName))";GTASA;GTAGAME_NAME="San Andreas";GTAGAME_ABBR="SA";GTAGAME_ABBRLOW="sa";GTAGAME_PROTAGONISTNAME="CJ";GTAGAME_CITYNAME="San Andreas";PLUGIN_SGV_10US;RW;_LA_SUPPORT;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)source;$(ProjectDir)include;$(ProjectDir)include\imgui;$(ProjectDir)include\imgui\backends;$(PLUGIN_SDK_DIR)\plugin_sa;$(PLUGIN_SDK_DIR)\plugin_sa\game_sa;$(PLUGIN_SDK_DIR)\plugin_sa\game_sa\enums;$(PLUGIN_SDK_DIR)\plugin_sa\game_sa\rw;$(PLUGIN_SDK_DIR)\shared;$(PLUGIN_SDK_DIR)\shared\game;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/sdl- /utf-8 /std:c++latest %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>Plugin_d.lib;d3d9.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(PLUGIN_SDK_DIR)\output\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <ImportLibrary>bin\GTA-SA\Debug\GiroflexVSL-PC.SA.lib</ImportLibrary>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <PostBuildEvent>
+      <Command>
+if defined GTA_SA_DIR ( 
+
+taskkill /IM gta_sa.exe /F /FI "STATUS eq RUNNING" 
+
+xcopy /Y "$(TargetPath)" "$(GTA_SA_DIR)\scripts" 
+
+)</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

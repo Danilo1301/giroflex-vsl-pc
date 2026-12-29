@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="input">
+      <UniqueIdentifier>{51fb9daa-f650-46ad-ba9e-aaa8af81ba70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="localization">
+      <UniqueIdentifier>{5c2c1140-40ba-4c13-9746-cd0987a3c990}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="log">
+      <UniqueIdentifier>{d944611c-56f5-4ca9-a6d2-0911d7272361}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="menu">
+      <UniqueIdentifier>{1430e380-820d-4257-8dd8-c34ee50fa5cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="menu\item">
+      <UniqueIdentifier>{e67c6d0e-0fb8-4349-97b3-1c19da442a43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="windows">
+      <UniqueIdentifier>{443ad6a1-4854-4be0-93b3-ef733548ce9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="json">
+      <UniqueIdentifier>{fac06403-49e9-41b7-a3c7-9d258736b420}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="source\input\Input.cpp">
+      <Filter>input</Filter>
+    </ClCompile>
+    <ClCompile Include="source\localization\Localization.cpp">
+      <Filter>localization</Filter>
+    </ClCompile>
+    <ClCompile Include="source\log\Log.cpp">
+      <Filter>log</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\KeySelector.cpp">
+      <Filter>menu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\Menu.cpp">
+      <Filter>menu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\PositionEditor.cpp">
+      <Filter>menu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\TextEditor.cpp">
+      <Filter>menu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\TipMessage.cpp">
+      <Filter>menu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\Window.cpp">
+      <Filter>menu</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\item\ButtonKey.cpp">
+      <Filter>menu\item</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\item\CheckBox.cpp">
+      <Filter>menu\item</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\item\Item.cpp">
+      <Filter>menu\item</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\item\NumberRange.cpp">
+      <Filter>menu\item</Filter>
+    </ClCompile>
+    <ClCompile Include="source\menu\item\Options.cpp">
+      <Filter>menu\item</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowEditingOptions.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowLightbarLed.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowLightGroup.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowLightgroupMenu.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowMain.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowPoint.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowRotateObject.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowSelectPattern.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowSettings.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowShadow.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\windows\WindowWhiteCorona.cpp">
+      <Filter>windows</Filter>
+    </ClCompile>
+    <ClCompile Include="source\Config.cpp" />
+    <ClCompile Include="source\Keybinds.cpp" />
+    <ClCompile Include="source\LightGroup.cpp" />
+    <ClCompile Include="source\LightGroups.cpp" />
+    <ClCompile Include="source\LightGroupShadow.cpp" />
+    <ClCompile Include="source\MobileImport.cpp" />
+    <ClCompile Include="source\Mod.cpp" />
+    <ClCompile Include="source\Pattern.cpp" />
+    <ClCompile Include="source\Patterns.cpp" />
+    <ClCompile Include="source\pch.cpp" />
+    <ClCompile Include="source\TestHelper.cpp" />
+    <ClCompile Include="source\Vehicle.cpp" />
+    <ClCompile Include="source\VehicleDummy.cpp" />
+    <ClCompile Include="source\Vehicles.cpp" />
+    <ClCompile Include="include\json_reader.cpp">
+      <Filter>json</Filter>
+    </ClCompile>
+    <ClCompile Include="include\json_value.cpp">
+      <Filter>json</Filter>
+    </ClCompile>
+    <ClCompile Include="include\json_writer.cpp">
+      <Filter>json</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="source\input\Input.h">
+      <Filter>input</Filter>
+    </ClInclude>
+    <ClInclude Include="source\localization\Localization.h">
+      <Filter>localization</Filter>
+    </ClInclude>
+    <ClInclude Include="source\log\Log.h">
+      <Filter>log</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\KeySelector.h">
+      <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\Menu.h">
+      <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\PositionEditor.h">
+      <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\TextEditor.h">
+      <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\TipMessage.h">
+      <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\Window.h">
+      <Filter>menu</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\item\ButtonKey.h">
+      <Filter>menu\item</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\item\CheckBox.h">
+      <Filter>menu\item</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\item\Item.h">
+      <Filter>menu\item</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\item\NumberRange.h">
+      <Filter>menu\item</Filter>
+    </ClInclude>
+    <ClInclude Include="source\menu\item\Options.h">
+      <Filter>menu\item</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowEditingOptions.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowLightbarLed.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowLightGroup.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowLightgroupMenu.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowMain.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowPoint.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowRotateObject.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowSelectPattern.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowSettings.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowShadow.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowTest.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\windows\WindowWhiteCorona.h">
+      <Filter>windows</Filter>
+    </ClInclude>
+    <ClInclude Include="source\Config.h" />
+    <ClInclude Include="source\CoronaTextures.h" />
+    <ClInclude Include="source\Keybind.h" />
+    <ClInclude Include="source\Keybinds.h" />
+    <ClInclude Include="source\LightGroup.h" />
+    <ClInclude Include="source\LightGroupRotateObject.h" />
+    <ClInclude Include="source\LightGroups.h" />
+    <ClInclude Include="source\LightGroupShadow.h" />
+    <ClInclude Include="source\MobileImport.h" />
+    <ClInclude Include="source\Mod.h" />
+    <ClInclude Include="source\Pattern.h" />
+    <ClInclude Include="source\PatternCycleStep.h" />
+    <ClInclude Include="source\PatternLoop.h" />
+    <ClInclude Include="source\Patterns.h" />
+    <ClInclude Include="source\pch.h" />
+    <ClInclude Include="source\Point.h" />
+    <ClInclude Include="source\TestHelper.h" />
+    <ClInclude Include="source\Vehicle.h" />
+    <ClInclude Include="source\VehicleDummy.h" />
+    <ClInclude Include="source\VehiclePatternData.h" />
+    <ClInclude Include="source\Vehicles.h" />
+  </ItemGroup>
+</Project>

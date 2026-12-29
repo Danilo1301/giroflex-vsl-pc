@@ -1,0 +1,3 @@
+[General]
+; Range in degrees for the lights (when direction is set to SIDES) is visible. Default is 80.0
+side_lights_visible_range = 73.000000
