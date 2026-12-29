@@ -4,6 +4,8 @@
 
 Customizable emergency lights and sirens for GTA San Andreas vehicles, with an in-game editor.
 
+<img width="800" height="534" alt="f5229d91-1636-4d1f-b811-d6b7c120d11a" src="https://github.com/user-attachments/assets/2899006a-0026-4ad6-a95c-e6f79cfb51ab" />
+
 ## Credits
 
 - @Danilo1301 (original author)
