@@ -62,6 +62,9 @@ Teclas de sirene, buzina e pattern 1/2 vêm sem atribuição: configure em **Op�
 2. Na aba **Grupo > Ajustes**, escolha o número de luzes, a posição, a distância, a curva e as cores.
 3. Escolha os patterns e, se quiser, a ordem e a duração de cada um.
 
+### Criar patterns
+Use o site [giroflex-pattern-editor](https://danilo1301.github.io/giroflex-pattern-editor/) e coloque o `.json` do pattern em `data/patterns`. Depois aperte **Ctrl + R** no jogo.
+
 ### Grupos e pontos
 - **Direção visível:** Ambos, Frente, Trás ou Lados.
 - **Acompanhar dummy:** a luz anda e gira junto com uma peça do modelo (ex.: guidão).

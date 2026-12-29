@@ -64,6 +64,9 @@ Siren, horn and pattern 1/2 keys are unassigned by default: set them in **Option
 2. In **Group > Settings**, choose the number of lights, position, spacing, curve and colors.
 3. Pick the patterns and, if you like, their order and duration.
 
+### Creating patterns
+Use the [giroflex-pattern-editor](https://danilo1301.github.io/giroflex-pattern-editor/) website and put the pattern `.json` in `data/patterns`. Then press **Ctrl + R** in game.
+
 ### Groups and points
 - **Visible direction:** Both, Front, Back or Sides.
 - **Follow dummy:** the light moves and turns with a model part (e.g. handlebars).
